@@ -1,0 +1,4 @@
+{
+  "title": "Hello from translations",
+  "cars": "{count, plural, =0 {No cars available} =1 {One car available} other {# cars available}}"
+}
